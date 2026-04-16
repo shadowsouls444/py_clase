@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout principal</title>
+</head>
+<body>
+    <h2>Saludo a este layout principal {{ nombre }}</h2>
+    <ul>
+        <li>Inicio</li>
+        <li>Componentes</li>
+        <li>Pages</li>
+        <li>Comentarios</li>
+        <li>Otros</li>
+    </ul>
+
+    {% block renderizado %}
+    {% endblock %}
+
+    {% block footer %}
+    {% endblock %}
+</body>
+</html>

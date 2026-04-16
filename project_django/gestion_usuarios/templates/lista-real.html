@@ -1,0 +1,18 @@
+{{nombreQuienLlama}}
+{{numero}}
+
+<br>
+<br>
+
+{{autor.nombre}}
+
+<br>
+<br>
+
+{% for autor in autores %}
+    <label>{{autor.id}} - {{autor.nombre}}</label>
+    <a href="{% url 'saludo-autor' autor.id %}">Ver detalles</a>
+
+    <a href="{% url 'gestion_usuarios:home' %}">Ver detalles</a>
+    <br>
+{% endfor %}

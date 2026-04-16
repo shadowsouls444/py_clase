@@ -1,0 +1,19 @@
+<!-- SIEMPRE DEBE IR DE PRIMERAS NO DEBE CONTENER CODIGO ANTES -->
+{% extends "layout.html" %}
+
+<!-- va el nombre del bloque que se puso en el componente padre -->
+{% block renderizado %}
+    <h1>Lista autores</h1>
+    {% include "lista-real.html" with nombreQuienLlama="holaAmigo" numero=5 autor=autores.0 %}
+    <br>
+    <label>En esta lista puede observar toda la informacion de los autores</label>
+    <br>
+    <br>
+    
+    <a href="{% url 'saludo-autor' 2 %}">Ir a saludo autor</a>
+{% endblock %}
+
+{% block footer %}
+    {% include "footer-lista.html" %}
+    <label>Este es el footer</label>
+{% endblock %}

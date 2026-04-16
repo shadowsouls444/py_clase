@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block renderizado %}
+        {% if prueba %}
+            <h1>Hola señor {{autor.nombre}}</h1>
+        {% else %}
+            <h1>Hola señor autor</h1>
+        {% endif %}
+
+            
+            <a href="{% url 'lista-autores' %}">Ir a lista autores</a>
+{% endblock %}
